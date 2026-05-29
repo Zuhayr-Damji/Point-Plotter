@@ -1,0 +1,7 @@
+#screen-container {
+    padding: 1rem;
+}
+
+#screen{
+    background-color: rgba(100,0,0,0.1);
+}
